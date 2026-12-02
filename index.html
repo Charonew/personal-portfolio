@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mustafa Ebubekir Kakilli — Yazılım Mühendisliği Öğrencisi &amp; Geliştirici</title>
+  <meta
+    name="description"
+    content="Mustafa Ebubekir Kakilli kişisel portfolyo, özgeçmiş ve aktif yazılım geliştirme çalışmaları."
+  />
+
+  <!-- Editorial Sage Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2354786B'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23F8FAF8' font-family='sans-serif' font-size='26' font-weight='700'%3EMK%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts: Plus Jakarta Sans + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/home.css" />
+  <link rel="stylesheet" href="css/interactive.css" />
+  <link rel="stylesheet" href="css/print.css" media="print" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skipToContent">Ana içeriğe geç</a>
+
+  <!-- Focused Top Navigation Bar (No Color Switcher) -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#/home" class="brand" data-view-link="home" aria-label="Mustafa Ebubekir Kakilli">
+        <span class="brand-mark" aria-hidden="true">MK</span>
+        <span class="brand-name">M. Ebubekir Kakilli</span>
+      </a>
+
+      <nav
+        class="primary-nav"
+        data-i18n-aria="nav.primaryLabel"
+        aria-label="Ana gezinme"
+      >
+        <a href="#/home" class="nav-link is-active" data-view-link="home" aria-current="page" data-i18n="nav.home">Anasayfa</a>
+        <a href="#/about" class="nav-link" data-view-link="about" data-i18n="nav.about">Hakkımda</a>
+        <a href="#/projects" class="nav-link" data-view-link="projects" data-i18n="nav.projects">Projeler</a>
+        <a href="#/contact" class="nav-link" data-view-link="contact" data-i18n="nav.contact">İletişim</a>
+      </nav>
+
+      <div class="header-controls">
+        <button
+          type="button"
+          class="icon-toggle is-active"
+          id="trail-toggle"
+          data-i18n-aria="nav.trailToggle"
+          data-i18n-title="nav.trailToggle"
+          aria-label="İmleç izini aç veya kapat"
+          title="İmleç izini aç veya kapat"
+          aria-pressed="true"
+        >
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3.5 14.5C6.5 14.5 6.8 6.5 10.5 6.5c3.2 0 2.7 5.5 6 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+            <circle cx="16.5" cy="11" r="1.4" fill="currentColor" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          data-i18n-aria="nav.themeToggle"
+          aria-label="Koyu veya açık temayı değiştir"
+          aria-pressed="true"
+        >
+          <svg class="icon-sun" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <circle cx="10" cy="10" r="3.5" stroke="currentColor" stroke-width="1.6" />
+            <path d="M10 2.5v2M10 15.5v2M2.5 10h2M15.5 10h2M4.7 4.7l1.4 1.4M13.9 13.9l1.4 1.4M15.3 4.7l-1.4 1.4M6.1 13.9l-1.4 1.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M15.8 11.9A6.5 6.5 0 0 1 8.1 4.2a6.5 6.5 0 1 0 7.7 7.7Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+
+        <div
+          class="lang-toggle"
+          role="group"
+          data-i18n-aria="nav.langLabel"
+          aria-label="Dil seçimi"
+        >
+          <button
+            type="button"
+            class="lang-btn is-active"
+            data-lang-choice="tr"
+            aria-pressed="true"
+          >TR</button>
+          <span class="lang-divider" aria-hidden="true">/</span>
+          <button
+            type="button"
+            class="lang-btn"
+            data-lang-choice="en"
+            aria-pressed="false"
+          >EN</button>
+        </div>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          data-i18n-aria="nav.menuToggle"
+          aria-label="Gezinme menüsünü aç veya kapat"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <nav
+      class="mobile-nav"
+      id="mobile-nav"
+      data-i18n-aria="nav.mobileLabel"
+      aria-label="Mobil gezinme"
+      hidden
+    >
+      <div class="container mobile-nav-inner">
+        <a href="#/home" class="mobile-nav-link is-active" data-view-link="home" data-i18n="nav.home">Anasayfa</a>
+        <a href="#/about" class="mobile-nav-link" data-view-link="about" data-i18n="nav.about">Hakkımda</a>
+        <a href="#/projects" class="mobile-nav-link" data-view-link="projects" data-i18n="nav.projects">Projeler</a>
+        <a href="#/contact" class="mobile-nav-link" data-view-link="contact" data-i18n="nav.contact">İletişim</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Print-Only Formatted CV Header -->
+  <section class="print-only print-cv-header" id="print-cv-header" aria-hidden="true">
+    <div class="print-cv-top">
+      <div>
+        <h1 class="print-name">Mustafa Ebubekir Kakilli</h1>
+        <p class="print-title" id="print-role-title">Yazılım Mühendisliği Öğrencisi &amp; Geliştirici</p>
+      </div>
+      <div class="print-meta">
+        <span id="print-location">Ankara, Türkiye</span>
+        <span>ebubekir.kakilli50@gmail.com</span>
+        <span>github.com/Charonew</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Multi-View Application Shell (Only the active view is displayed) -->
+  <main id="main-content" class="app-main">
+    <!-- =========================================================
+         VIEW A: ANASAYFA (HOME)
+         ========================================================= -->
+    <section class="page-view is-active" id="view-home" data-view="home" aria-labelledby="hero-heading">
+      <div class="container">
+        <!-- Interactive Hero Stage: dot field reacts to the cursor -->
+        <div class="hero-stage" id="hero-stage">
+          <canvas class="hero-field" id="hero-field" aria-hidden="true"></canvas>
+          <div class="hero-stage-inner">
+            <div class="hero-copy">
+              <p class="eyebrow mono-tag" data-i18n="home.eyebrow">OSTİM TEKNİK ÜNİVERSİTESİ · YAZILIM MÜHENDİSLİĞİ</p>
+              <h1 class="hero-name" id="hero-heading">Mustafa Ebubekir Kakilli</h1>
+              <p class="hero-role" id="hero-title">Yazılım Mühendisliği Öğrencisi &amp; Geliştirici</p>
+              <p class="typed-line" aria-hidden="true">
+                <span class="typed-prefix" id="typed-prefix">Şu an</span>
+                <span class="typed-chip"><span id="typed-text"></span><span class="typed-caret"></span></span>
+              </p>
+              <p class="hero-intro" id="hero-intro">
+                Web arayüzleri, yazılım prototipleri ve ortak oyun projeleri geliştiriyorum.
+              </p>
+
+              <div class="hero-actions">
+                <a href="#/projects" class="btn btn-primary magnetic" data-view-link="projects">
+                  <span data-i18n="home.ctaProjects">Projeler</span>
+                  <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M4.5 10h11m0 0-4-4m4 4-4 4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+                <a href="#/about" class="btn btn-secondary magnetic" data-view-link="about">
+                  <span data-i18n="home.ctaAbout">Hakkımda &amp; CV</span>
+                </a>
+                <a
+                  href="https://github.com/Charonew"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline magnetic"
+                >
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.56 2.35 1.11 2.92.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.35 9.35 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.22 10.22 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z" />
+                  </svg>
+                  <span data-i18n="home.ctaGithub">GitHub</span>
+                </a>
+              </div>
+            </div>
+
+            <aside
+              class="profile-card tilt spotlight tone-sage"
+              id="home-profile-card"
+              data-i18n-aria="home.snapshotAria"
+              aria-label="Profil özeti"
+            >
+              <!-- Populated from data/home.js -->
+            </aside>
+          </div>
+        </div>
+
+        <!-- Count-up Stats -->
+        <div class="stats-strip" id="home-stats">
+          <!-- Populated from data/home.js -->
+        </div>
+
+        <!-- Focus Explorer + Right Now -->
+        <div class="home-split">
+          <div class="home-panel" id="home-explorer">
+            <!-- Populated from data/home.js -->
+          </div>
+          <div class="home-panel home-panel--muted" id="home-now">
+            <!-- Populated from data/home.js -->
+          </div>
+        </div>
+
+        <!-- Tech Marquee -->
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee-track" id="home-marquee"></div>
+        </div>
+
+        <!-- Page Entry Cards -->
+        <div class="entry-grid" id="home-entry-grid">
+          <!-- Populated from data/home.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW B: HAKKIMDA (ABOUT & CV)
+         ========================================================= -->
+    <section class="page-view" id="view-about" data-view="about" aria-labelledby="about-heading" hidden>
+      <div class="container">
+        <div class="page-header page-header--split">
+          <div>
+            <p class="eyebrow mono-tag" data-i18n="about.eyebrow">HAKKIMDA &amp; ÖZGEÇMİŞ</p>
+            <h1 class="page-title" id="about-heading" data-i18n="about.heading">Hakkımda &amp; CV</h1>
+            <p class="page-subtitle" data-i18n="about.subheading">
+              Akademik mühendislik temelim, öğrenci topluluğu liderliği ve uygulamalı yazılım geliştirme sürecim.
+            </p>
+          </div>
+          <div class="page-header-actions">
+            <button type="button" class="btn btn-primary btn-sm print-btn" id="print-cv-btn">
+              <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7V3.5h10V7M5 14H3.5A1.5 1.5 0 0 1 2 12.5v-4A1.5 1.5 0 0 1 3.5 7h13A1.5 1.5 0 0 1 18 8.5v4a1.5 1.5 0 0 1-1.5 1.5H15M5 11.5h10V17H5v-5.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span data-i18n="about.printBtn">CV’yi Yazdır / PDF Kaydet</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Asymmetric Background & Fact Sheet -->
+        <div class="about-overview">
+          <div class="about-story-card">
+            <h2 class="print-only print-section-heading" data-i18n="about.sectionLabels.summary">Profil Özeti</h2>
+            <p class="story-lead" data-i18n="about.storyLead">
+              Ostim Teknik Üniversitesi’nde Yazılım Mühendisliği 2. sınıf öğrencisiyim.
+            </p>
+            <p class="story-body" data-i18n="about.storyBody">
+              Kullanıcı odaklı web arayüzleri, nesne yönelimli yazılım geliştirme ve oyun sistemleri üzerine çalışıyorum.
+            </p>
+          </div>
+          <aside class="about-facts-card" id="about-facts">
+            <!-- Populated from data/translations.js -->
+          </aside>
+        </div>
+
+        <!-- Filterable CV & Skills Module -->
+        <div class="cv-workspace">
+          <div class="cv-workspace-top">
+            <div>
+              <h2 class="cv-heading" data-i18n="about.cvTitle">Özgeçmiş &amp; Teknik Profil</h2>
+              <p class="cv-subheading" data-i18n="about.cvSubtitle">
+                Bölümleri filtreleyebilir veya tüm özgeçmişi PDF olarak kaydedebilirsiniz.
+              </p>
+            </div>
+
+            <div
+              class="cv-tabs"
+              role="tablist"
+              data-i18n-aria="about.cvTabsAria"
+              aria-label="Özgeçmiş filtreleri"
+            >
+              <button
+                type="button"
+                role="tab"
+                class="cv-tab is-active"
+                id="tab-all"
+                data-cv-filter="all"
+                aria-selected="true"
+                data-i18n="about.tabs.all"
+              >Tümü</button>
+              <button
+                type="button"
+                role="tab"
+                class="cv-tab"
+                id="tab-education"
+                data-cv-filter="education"
+                aria-selected="false"
+                tabindex="-1"
+                data-i18n="about.tabs.education"
+              >Eğitim</button>
+              <button
+                type="button"
+                role="tab"
+                class="cv-tab"
+                id="tab-leadership"
+                data-cv-filter="leadership"
+                aria-selected="false"
+                tabindex="-1"
+                data-i18n="about.tabs.leadership"
+              >Liderlik &amp; Deneyim</button>
+              <button
+                type="button"
+                role="tab"
+                class="cv-tab"
+                id="tab-skills"
+                data-cv-filter="skills"
+                aria-selected="false"
+                tabindex="-1"
+                data-i18n="about.tabs.skills"
+              >Yetenekler</button>
+            </div>
+          </div>
+
+          <div class="cv-sections">
+            <div class="cv-block" data-cv-section="education">
+              <div class="cv-block-header">
+                <span class="cv-block-index mono-tag">01</span>
+                <h3 class="cv-block-title" data-i18n="about.sectionLabels.education">Eğitim</h3>
+              </div>
+              <div class="timeline" id="cv-education-list"></div>
+            </div>
+
+            <div class="cv-block" data-cv-section="leadership">
+              <div class="cv-block-header">
+                <span class="cv-block-index mono-tag">02</span>
+                <h3 class="cv-block-title" data-i18n="about.sectionLabels.leadership">Liderlik &amp; Topluluk Deneyimi</h3>
+              </div>
+              <div class="timeline" id="cv-leadership-list"></div>
+            </div>
+
+            <div class="cv-block" data-cv-section="skills">
+              <div class="cv-block-header">
+                <span class="cv-block-index mono-tag">03</span>
+                <h3 class="cv-block-title" data-i18n="about.sectionLabels.skills">Teknik Yetenekler</h3>
+              </div>
+              <div class="skills-grid" id="cv-skills-list"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW C: PROJELER (PROJECTS & GROWING LAB)
+         ========================================================= -->
+    <section class="page-view" id="view-projects" data-view="projects" aria-labelledby="projects-heading" hidden>
+      <div class="container">
+        <div class="page-header page-header--split">
+          <div>
+            <p class="eyebrow mono-tag" data-i18n="projects.eyebrow">PROJELER &amp; GROWING LAB</p>
+            <h1 class="page-title" id="projects-heading" data-i18n="projects.heading">Projeler &amp; Geliştirme Alanı</h1>
+            <p class="page-subtitle" data-i18n="projects.subheading">
+              GitHub hesabım yeni ve aktif olarak büyüyor. Üzerinde çalıştığım aktif projeleri, prototipleri ve öğrenme denemelerimi şeffaf bir geliştirme alanı olarak paylaşıyorum.
+            </p>
+          </div>
+          <div class="page-header-actions">
+            <span class="lab-pill mono-tag" data-i18n="projects.labBadge">AKTİF GELİŞTİRME ALANI</span>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Populated from data/projects.js -->
+        </div>
+
+        <div class="github-banner">
+          <div class="github-banner-copy">
+            <span class="mono-tag banner-eyebrow" data-i18n="projects.githubCallout.badge">GITHUB · @CHARONEW</span>
+            <h2 class="banner-title" data-i18n="projects.githubCallout.title">Geliştirme Sürecini GitHub’da Takip Edin</h2>
+            <p class="banner-desc" data-i18n="projects.githubCallout.description">
+              Yeni C# uygulamaları, Python denemeleri, ders projeleri ve ortak yazılım çalışmaları eklendikçe profilim düzenli olarak güncelleniyor.
+            </p>
+          </div>
+          <div class="github-banner-action">
+            <span class="mono-tag banner-meta" data-i18n="projects.githubCallout.metaNote">Açık depolar &amp; devam eden commit akışı</span>
+            <a
+              href="https://github.com/Charonew"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.56 2.35 1.11 2.92.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.35 9.35 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.22 10.22 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z" />
+              </svg>
+              <span data-i18n="projects.githubCallout.cta">github.com/Charonew Profilini Aç</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW D: İLETİŞİM (CONTACT)
+         ========================================================= -->
+    <section class="page-view" id="view-contact" data-view="contact" aria-labelledby="contact-heading" hidden>
+      <div class="container">
+        <div class="page-header">
+          <p class="eyebrow mono-tag" data-i18n="contact.eyebrow">İLETİŞİM</p>
+          <h1 class="page-title" id="contact-heading" data-i18n="contact.heading">İletişime Geçin</h1>
+          <p class="page-subtitle" data-i18n="contact.subheading">
+            Yazılım projeleri, ekip iş birlikleri, öğrenci geliştirici etkinlikleri veya tanışmak için doğrudan ulaşabilirsiniz.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Channels Panel -->
+          <div class="contact-panel contact-panel--channels">
+            <h2 class="panel-heading" data-i18n="contact.channelsTitle">Doğrudan Kanallar</h2>
+            <p class="panel-subtitle" data-i18n="contact.channelsSubtitle">
+              E-posta adresimi tek tıkla kopyalayabilir veya profil bağlantılarımdan ulaşabilirsiniz.
+            </p>
+
+            <div class="channel-list">
+              <div class="channel-item">
+                <div class="channel-icon channel-icon--sage" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none">
+                    <path d="M3 5.5A1.5 1.5 0 0 1 4.5 4h11A1.5 1.5 0 0 1 17 5.5v9a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 3 14.5v-9Z" stroke="currentColor" stroke-width="1.5" />
+                    <path d="m4 6 6 4.5L16 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <div class="channel-body">
+                  <span class="channel-label" data-i18n="contact.emailLabel">E-posta</span>
+                  <a href="mailto:ebubekir.kakilli50@gmail.com" class="channel-value" id="contact-email-link">
+                    ebubekir.kakilli50@gmail.com
+                  </a>
+                </div>
+                <button type="button" class="copy-btn" id="copy-email-btn">
+                  <svg class="icon-sm" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <rect x="7" y="7" width="9" height="9" rx="2" stroke="currentColor" stroke-width="1.5" />
+                    <path d="M13 7V5.5A1.5 1.5 0 0 0 11.5 4h-6A1.5 1.5 0 0 0 4 5.5v6A1.5 1.5 0 0 0 5.5 13H7" stroke="currentColor" stroke-width="1.5" />
+                  </svg>
+                  <span id="copy-email-label" data-i18n="contact.copyBtn">Kopyala</span>
+                </button>
+              </div>
+
+              <a
+                href="https://github.com/Charonew"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="channel-item channel-item--link"
+              >
+                <div class="channel-icon channel-icon--mauve" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.56 2.35 1.11 2.92.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.35 9.35 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.22 10.22 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z" />
+                  </svg>
+                </div>
+                <div class="channel-body">
+                  <span class="channel-label" data-i18n="contact.githubLabel">GitHub</span>
+                  <span class="channel-value" data-i18n="contact.githubValue">github.com/Charonew</span>
+                </div>
+                <span class="channel-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/ebubekir-kakilli-84b101326"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="channel-item channel-item--link"
+                id="linkedin-slot"
+              >
+                <div class="channel-icon channel-icon--cocoa" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none">
+                    <rect x="3" y="3" width="14" height="14" rx="3" stroke="currentColor" stroke-width="1.5" />
+                    <path d="M6.75 8.5v5M6.75 6.3v.1M9.75 13.5v-2.8a1.7 1.7 0 0 1 3.4 0v2.8M9.75 8.5v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <div class="channel-body">
+                  <span class="channel-label" data-i18n="contact.linkedinLabel">LinkedIn</span>
+                  <span class="channel-value" id="linkedin-value">linkedin.com/in/ebubekir-kakilli-84b101326</span>
+                </div>
+                <span class="channel-arrow" id="linkedin-pill" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Message Form Panel -->
+          <div class="contact-panel contact-panel--form">
+            <h2 class="panel-heading" data-i18n="contact.formTitle">Mesaj Gönderin</h2>
+            <p class="panel-subtitle" data-i18n="contact.formSubtitle">
+              Kısa bir not bırakabilir veya doğrudan e-posta uygulamanızla göndermek üzere hazırlayabilirsiniz.
+            </p>
+
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-field">
+                <label for="contact-name" data-i18n="contact.nameLabel">Ad Soyad</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  autocomplete="name"
+                  required
+                  data-i18n-placeholder="contact.namePlaceholder"
+                  placeholder="Adınız ve soyadınız"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email" data-i18n="contact.emailInputLabel">E-posta Adresi</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  autocomplete="email"
+                  required
+                  data-i18n-placeholder="contact.emailInputPlaceholder"
+                  placeholder="ornek@eposta.com"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="contact-message" data-i18n="contact.messageLabel">Mesajınız</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="4"
+                  required
+                  data-i18n-placeholder="contact.messagePlaceholder"
+                  placeholder="Proje, iş birliği veya iletmek istediğiniz konu hakkında kısaca yazın..."
+                ></textarea>
+              </div>
+
+              <p class="form-error" id="form-error" role="alert" data-i18n="contact.errorRequired" hidden></p>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <span data-i18n="contact.submitBtn">Mesajı Hazırla</span>
+                <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M3.5 10.5 16.5 4l-4 12.5-2.75-4.25L3.5 10.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </form>
+
+            <div class="form-confirmation" id="form-confirmation" role="status" aria-live="polite" hidden>
+              <div class="confirmation-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="m6 12.5 4 4 8-8.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3 class="confirmation-title" data-i18n="contact.successTitle">Mesajınız gönderilmeye hazır</h3>
+              <p class="confirmation-body" data-i18n="contact.successBody">
+                Mesajınız başarıyla kaydedildi. Doğrudan e-posta uygulamanızda açarak iletebilir veya yeni bir mesaj oluşturabilirsiniz.
+              </p>
+              <div class="confirmation-actions">
+                <a href="#" class="btn btn-primary btn-sm" id="confirmation-mailto" data-i18n="contact.successMailto">
+                  E-posta Uygulamasında Aç
+                </a>
+                <button type="button" class="btn btn-secondary btn-sm" id="confirmation-reset" data-i18n="contact.successReset">
+                  Yeni Mesaj Yaz
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Grounded Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-identity">
+        <span class="footer-brand" data-i18n="footer.rights">Mustafa Ebubekir Kakilli</span>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <span class="footer-location" data-i18n="footer.location">Ankara, Türkiye</span>
+      </div>
+      <div class="footer-links">
+        <a href="#/home" data-view-link="home" data-i18n="nav.home">Anasayfa</a>
+        <a href="#/about" data-view-link="about" data-i18n="nav.about">Hakkımda</a>
+        <a href="#/projects" data-view-link="projects" data-i18n="nav.projects">Projeler</a>
+        <a href="#/contact" data-view-link="contact" data-i18n="nav.contact">İletişim</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Subtle Palette Cursor Trail (mouse / trackpad only) -->
+  <canvas class="cursor-trail" id="cursor-trail" aria-hidden="true"></canvas>
+
+  <!-- Copy Feedback Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Structured Data Modules -->
+  <script defer src="data/profile.js"></script>
+  <script defer src="data/translations.js"></script>
+  <script defer src="data/cv.js"></script>
+  <script defer src="data/projects.js"></script>
+  <script defer src="data/home.js"></script>
+
+  <!-- Multi-View Application Scripts -->
+  <script defer src="js/state.js"></script>
+  <script defer src="js/render.js"></script>
+  <script defer src="js/effects.js"></script>
+  <script defer src="js/interactions.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

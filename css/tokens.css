@@ -1,0 +1,140 @@
+/* ==========================================================================
+   Design Tokens — Main Theme: Dark | Light Theme: Warm Brown-Stone (Zero Pink)
+   Palette: Sage + Plum (#7C5A66) + Dusty Rose (#B98F88) + Espresso (#7A6258 / #4C362D)
+   ========================================================================== */
+
+:root {
+  /* Light Theme Surfaces — Warm Earthy Taupe-Brown (Strict R > G > B, Zero Pink) */
+  --bg-canvas: #E6E2DC;
+  --surface-muted: #DBD6CE;
+  --surface-card: #F4F1EC;
+  --surface-elevated: #FAF8F4;
+  --surface-header: rgba(230, 226, 220, 0.92);
+
+  /* Crisp Ink Hierarchy */
+  --ink-primary: #1F1B18;
+  --ink-strong: #332C27;
+  --ink-secondary: #544B44;
+  --ink-muted: #73685F;
+
+  /* Architectural Borders */
+  --line-subtle: rgba(31, 27, 24, 0.11);
+  --line-medium: rgba(31, 27, 24, 0.19);
+  --line-strong: rgba(31, 27, 24, 0.28);
+
+  /* 1. Light Accent — Sage Green */
+  --sage: #5E8778;
+  --sage-strong: #466B5E;
+  --sage-ink: #1F3930;
+  --sage-tint: #D7E3DE;
+  --sage-tint-soft: #E2EBE7;
+  --sage-border: rgba(70, 107, 94, 0.38);
+
+  /* 2. Dark Accent — Dusty Plum (#7C5A66 & #90737D) */
+  --mauve: #7C5A66;
+  --mauve-soft: #90737D;
+  --mauve-strong: #62434E;
+  --mauve-ink: #472D36;
+  --mauve-tint: #E4D9DD;
+  --mauve-tint-soft: #ECE4E7;
+  --mauve-border: rgba(124, 90, 102, 0.40);
+
+  /* 3. Light Accent — Dusty Rose / Clay (#B98F88) */
+  --cocoa: #B98F88;
+  --cocoa-rose: #B98F88;
+  --cocoa-strong: #9A726B;
+  --cocoa-ink: #5A3E39;
+  --cocoa-tint: #ECE1DE;
+  --cocoa-tint-soft: #F2EAE7;
+  --cocoa-border: rgba(185, 143, 136, 0.44);
+
+  /* 4. Dark Accent — Deep Cocoa / Espresso (#7A6258 & #4C362D) */
+  --espresso: #6B5146;
+  --espresso-strong: #4C362D;
+  --espresso-ink: #4C362D;
+  --espresso-tint: #E2D9D4;
+  --espresso-tint-soft: #EBE4DF;
+  --espresso-border: rgba(107, 81, 70, 0.42);
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Layout & Geometry */
+  --container-max: 1120px;
+  --header-height: 68px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(31, 27, 24, 0.06);
+  --shadow-sm: 0 6px 18px rgba(31, 27, 24, 0.06), 0 1px 3px rgba(31, 27, 24, 0.04);
+  --shadow-md: 0 14px 30px rgba(31, 27, 24, 0.09), 0 2px 6px rgba(31, 27, 24, 0.05);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-base: 240ms;
+}
+
+/* ==========================================================================
+   Main Theme: Dark
+   Alternating Light / Dark Accents:
+   Sage (Light) -> Plum #7C5A66 (Dark) -> Clay #B98F88 (Light) -> Espresso (Dark)
+   ========================================================================== */
+html[data-theme='dark'] {
+  --bg-canvas: #161415;
+  --surface-muted: #1E1A1C;
+  --surface-card: #242022;
+  --surface-elevated: #2D282A;
+  --surface-header: rgba(22, 20, 21, 0.88);
+
+  --ink-primary: #F2EEED;
+  --ink-strong: #DFD9D7;
+  --ink-secondary: #B4AAAD;
+  --ink-muted: #8E8387;
+
+  --line-subtle: rgba(242, 238, 237, 0.10);
+  --line-medium: rgba(242, 238, 237, 0.18);
+  --line-strong: rgba(242, 238, 237, 0.28);
+
+  /* 1. Light */
+  --sage: #74A090;
+  --sage-strong: #54786B;
+  --sage-ink: #C2E0D6;
+  --sage-tint: rgba(116, 160, 144, 0.20);
+  --sage-tint-soft: rgba(116, 160, 144, 0.13);
+  --sage-border: rgba(116, 160, 144, 0.44);
+
+  /* 2. Dark (#7C5A66) */
+  --mauve: #7C5A66;
+  --mauve-soft: #90737D;
+  --mauve-strong: #674954;
+  --mauve-ink: #DFC3CD;
+  --mauve-tint: rgba(124, 90, 102, 0.26);
+  --mauve-tint-soft: rgba(124, 90, 102, 0.16);
+  --mauve-border: rgba(144, 115, 125, 0.45);
+
+  /* 3. Light (#B98F88) */
+  --cocoa: #B98F88;
+  --cocoa-rose: #B98F88;
+  --cocoa-strong: #9E7670;
+  --cocoa-ink: #ECD3CE;
+  --cocoa-tint: rgba(185, 143, 136, 0.22);
+  --cocoa-tint-soft: rgba(185, 143, 136, 0.14);
+  --cocoa-border: rgba(185, 143, 136, 0.44);
+
+  /* 4. Dark (#7A6258 / #4C362D) */
+  --espresso: #6B5146;
+  --espresso-strong: #4C362D;
+  --espresso-ink: #D8C4BA;
+  --espresso-tint: rgba(122, 98, 88, 0.26);
+  --espresso-tint-soft: rgba(122, 98, 88, 0.16);
+  --espresso-border: rgba(122, 98, 88, 0.48);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-sm: 0 8px 22px rgba(0, 0, 0, 0.34), 0 1px 3px rgba(0, 0, 0, 0.24);
+  --shadow-md: 0 16px 36px rgba(0, 0, 0, 0.46), 0 2px 8px rgba(0, 0, 0, 0.28);
+}

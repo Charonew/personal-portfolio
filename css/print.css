@@ -1,0 +1,187 @@
+/* ==========================================================================
+   Print / Save as PDF Stylesheet — Formatted Editorial CV Output
+   ========================================================================== */
+
+@page {
+  size: A4;
+  margin: 14mm 15mm;
+}
+
+@media print {
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    background-image: none !important;
+    color: #161D1A !important;
+    font-size: 10.2pt;
+    line-height: 1.5;
+  }
+
+  .skip-link,
+  .cursor-trail,
+  .site-header,
+  .site-footer,
+  .toast,
+  .page-header,
+  .cv-workspace-top,
+  #view-home,
+  #view-projects,
+  #view-contact {
+    display: none !important;
+  }
+
+  #view-about,
+  #view-about[hidden] {
+    display: block !important;
+    padding: 0 !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-cv-header {
+    padding-bottom: 12px;
+    margin-bottom: 14px;
+    border-bottom: 2px solid #54786B;
+  }
+
+  .print-cv-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+  }
+
+  .print-name {
+    font-size: 20pt;
+    font-weight: 800;
+    color: #161D1A;
+    margin: 0 0 4px;
+    letter-spacing: -0.02em;
+  }
+
+  .print-title {
+    font-size: 10.5pt;
+    font-weight: 600;
+    color: #46534D;
+    margin: 0;
+  }
+
+  .print-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+    font-family: var(--font-mono);
+    font-size: 8.5pt;
+    color: #46534D;
+  }
+
+  .container {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+  }
+
+  .about-overview {
+    display: block !important;
+    margin-bottom: 14px !important;
+  }
+
+  .about-story-card,
+  .cv-workspace {
+    border: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    background: #FFFFFF !important;
+  }
+
+  .about-facts-card {
+    margin-top: 10px;
+    padding: 10px 12px !important;
+    border: 1px solid #C8D0CC !important;
+    background: #F2F4F2 !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px 16px;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .fact-row {
+    border-bottom: none !important;
+    padding: 0 !important;
+  }
+
+  .print-section-heading {
+    font-size: 11pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #1F3930;
+    border-bottom: 1px solid #C8D0CC;
+    padding-bottom: 4px;
+    margin: 0 0 8px;
+  }
+
+  .cv-sections {
+    gap: 14px !important;
+  }
+
+  .cv-block,
+  .cv-block[hidden] {
+    display: block !important;
+  }
+
+  .cv-block-header {
+    border-bottom: 1px solid #C8D0CC;
+    padding-bottom: 4px;
+    margin-bottom: 10px;
+    break-after: avoid;
+  }
+
+  .timeline {
+    padding-left: 0 !important;
+    gap: 10px !important;
+  }
+
+  .timeline::before,
+  .timeline-item::before {
+    display: none !important;
+  }
+
+  .timeline-item {
+    padding: 10px 12px !important;
+    border: 1px solid #D4DBD7 !important;
+    background: #FFFFFF !important;
+    break-inside: avoid;
+  }
+
+  .timeline-period,
+  .cv-block-index,
+  .skill-pill,
+  .tech-tag {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .skills-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 10px !important;
+  }
+
+  .skill-group {
+    padding: 10px 12px !important;
+    border: 1px solid #D4DBD7 !important;
+    background: #FFFFFF !important;
+    break-inside: avoid;
+  }
+}

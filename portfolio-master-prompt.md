@@ -1,67 +1,60 @@
 # Portfolio Website Master Prompt
 
-You are a Senior Frontend Developer and UI/UX Designer. Create a personal portfolio website for me with a clean, airy, pastel, minimal, and modern aesthetic—elevated with smooth animations and subtle micro-interactions so it never feels flat, generic, or static.
+You are a Senior Frontend Developer and UI/UX Designer. Build a distinct, characterful, modern personal portfolio website for me with soft pastel tones and clean editorial structure—without looking generic, overly white, or AI-templated. Strictly NO dark/hacker/cyber themes or neon colors.
 
 ---
 
-## 1. Design Direction & Atmosphere (Strictly NO Dark / Neon / Cyber Theme)
-- **Color Palette:** Do NOT use a dark/hacker/cyber theme or neon colors. Use a soft, eye-friendly off-white / warm cream background (`#FAF9F6` or `#F8FAFC`) paired with crisp white (`#FFFFFF`) or subtle stone card surfaces.
-- **Pastel Accents:** Use soft sage green (`#84A59D` or `#7FA99B`) as the primary accent, and soft peach/blush (`#F28482` / `#F6BD60`) or soft sky blue as secondary accents. Use deep charcoal/slate (`#1E293B` and `#475569`) for text instead of harsh pure black.
-- **Typography:** Use a clean, modern sans-serif font family (such as `Plus Jakarta Sans` or `Inter`) for body and headings, and a clean monospace font for technical tags, status labels, or version notes.
-- **Visual Character & Motion:**
-  - Include very soft, slow-moving pastel mesh gradient blobs in the background that gently breathe without distracting from content.
-  - Animate sections and cards smoothly on scroll (`fade-up` / staggered entrance).
-  - Add subtle micro-interactions on cards: gentle elevation on hover, soft shadow expansion, and delicate border highlights.
-  - Include a small, tasteful pastel accent switcher in the header or corner (e.g., Sage Green / Soft Peach / Ice Blue) so visitors can preview subtle palette shifts.
+## 1. Multi-View / Separate Page Navigation (NOT Single-Page Scroll)
+- Do NOT build a single long scrolling page where clicking navigation links merely scrolls down to anchors.
+- Implement distinct views/pages or route/view transitions so clicking **Anasayfa (Home)**, **Hakkımda (About & CV)**, **Projeler (Projects)**, or **İletişim (Contact)** switches cleanly to that dedicated page/view (with smooth transition and scroll reset to top).
+- Keep the top navigation bar clean and focused: **Anasayfa**, **Hakkımda**, **Projeler**, **İletişim**, plus the **TR | EN** language switch.
 
 ---
 
-## 2. Bilingual Support (TR / EN)
-- Include a one-click **TR | EN** language toggle in the top navigation bar.
-- Every heading, subheading, button, CV item, project card, and contact element must update cleanly and immediately when switching languages.
-- Set **Turkish (TR)** as the default initial language.
+## 2. Color Palette & Visual Character (NO Color Switcher, NO Excess Blank White)
+- **Remove the theme/accent color switcher completely.** Do NOT include color-picker dots or buttons that change the site's accent colors.
+- **Craft a cohesive, deliberate editorial pastel palette** with real depth and warmth rather than stark white everywhere:
+  - Warm linen / soft oat / muted sand-stone surfaces (e.g., `#F4EFEA`, `#ECE5DD`, `#FAF7F2`) paired with crisp editorial contrast (`#18181B` / `#27272A` for primary text, `#52525B` for secondary text).
+  - A curated, harmonious pastel pairing—such as muted sage/eucalyptus (`#6E8F84`), warm terracotta/apricot (`#D98A6C`), and soft periwinkle/slate-blue (`#7C93B5`) used intentionally for subtle accents, tags, and structural blocks—so the page feels designed, layered, and alive rather than empty white.
+- **Typography & Layout Rhythm:** Strong typographic hierarchy, asymmetric editorial grids, subtle borders/dividers, and balanced density so sections feel purposeful rather than sparse or overly airy.
 
 ---
 
-## 3. Site Structure (4 Core Sections)
-Provide a sticky, translucent (glassmorphism) top navigation bar with smooth navigation to these **4 core sections**:
-
-### A. Home (Anasayfa / Hero)
-- **Identity & Intro:**
-  - Name: **Mustafa Ebubekir Kakilli**
-  - Title: **Software Engineering Student & Developer** (Yazılım Mühendisliği Öğrencisi & Geliştirici)
-  - Concise, approachable intro highlighting clean interfaces, modern web tools, and hands-on software/game prototypes.
-- **Primary Actions (CTA):** Clear buttons to jump to **Projects**, **About & CV**, plus a direct link to GitHub (`https://github.com/Charonew`).
-- **Editorial Bento Accent:** Next to or below the hero copy, include a compact Bento summary card showing current focus areas, location (**Ankara**), and core interests (**Frontend, C#, Game Dev**).
-
-### B. About & Interactive CV (Hakkımda & CV)
-- **Personal Story:** Mention being a 2nd-year English-taught Software Engineering student at **Ostim Technical University** (Ostim Teknik Üniversitesi), with a strong interest in user-friendly software, collaborative building, and shipping ideas.
-- **Interactive CV / Timeline:** Build a clean, tabbed or filterable CV view rather than a wall of static text:
-  - **Education:** Ostim Technical University (Software Engineering, English), Nevşehir Kardelen Fen Lisesi.
-  - **Leadership & Community:** Vice President and founding-era team member of **Huawei Student Developers (HSD)** at Ostim Technical University, helping organize events such as the **Inspire Day** hackathon; former team captain of a **Teknofest** rocket team during high school.
-  - **Skills:** Categorized, pastel-styled skill pills (e.g., Frontend & UI, C#, Python, C++ Fundamentals, Git & GitHub, VS Code).
-  - **Print / Save as PDF:** Include a clean button that formats the CV nicely for printing or saving as PDF.
-
-### C. Projects & Growing Lab (Projeler & GitHub Laboratuvarı)
-- **Honest & Smart Positioning:** My GitHub account is relatively new and actively growing—I do not have dozens of massive finished projects yet. Frame this section as an **Active Build Log / Prototype & Experiment Lab (Growing Lab)** rather than pretending to have a huge archive. That feels authentic, transparent, and engineering-minded.
-- **Project Cards:** Each card should display a project title, a clear status badge (e.g., *In Progress*, *Prototype*, *Learning Lab*), tech tags, a concise summary of what it does or explores, and a link where relevant.
-- **Starter Cards (structured to be easily edited/expanded):**
-  1. **Co-op Game Development Project:** An active game project built collaboratively with a teammate, focusing on core mechanics and systems design. (*Status: In Progress*)
-  2. **Personal Portfolio & Interactive CV:** A pastel minimal portfolio with full TR/EN switching and interactive CV features. (*Status: Live*)
-  3. **Code, C# & Python Lab:** Coursework implementations, C# practice, and Python experiments built while learning core software engineering concepts. (*Status: Continuously Updated*)
-- **GitHub Callout Card:** Add a clean card pointing to `https://github.com/Charonew` inviting visitors to follow my ongoing experiments, commits, and learning progress as the repository list grows.
-
-### D. Contact (İletişim)
-- **Inviting Closing:** Friendly, uncluttered section for collaborations, projects, or saying hello.
-- **Direct Channels with Copy Action:**
-  - Email: `ebubekir.kakilli50@gmail.com` (with one-click copy feedback)
-  - GitHub: `https://github.com/Charonew`
-  - LinkedIn link slot (clean placeholder ready to fill in)
-- **Minimal Contact Form:** Name, Email, and Message fields with a calm confirmation state upon submission.
+## 3. Natural, Grounded Copy (NO Meta / Cliché Phrases)
+- Write natural, confident, human software-engineering copy in both Turkish (TR) and English (EN).
+- **Strictly avoid** meta or cliché filler phrases such as *"pastel minimal tasarım"*, *"sakin bir onay ekranı"*, *"huzurlu"*, *"sakinlik ve sadelik"* as marketing buzzwords. Let the design and work speak directly without talking about how "minimal" or "calm" the site is.
+- Default language: **Turkish (TR)**, with instant **TR | EN** switching across all pages/views.
 
 ---
 
-## 4. Technical & Structural Requirements
-- Fully responsive across desktop, tablet, and mobile viewports.
-- Store structured content (projects, CV timeline, skills, translations) cleanly in organized data files/modules so adding or updating items later is effortless.
-- Keep animations smooth (60fps feel), avoid heavy layout shifts, and follow clean accessibility practices.
+## 4. Core Pages & Content
+
+### A. Anasayfa (Home)
+- Name: **Mustafa Ebubekir Kakilli**
+- Role: Software Engineering Student & Developer (2nd-year English-taught Software Engineering at **Ostim Technical University**).
+- Clear intro focused on building interfaces, software prototypes, and games, plus quick navigation to **Projeler**, **Hakkımda**, and GitHub (`https://github.com/Charonew`).
+- Structured editorial blocks/cards on the home view highlighting current focus areas (Frontend, C#, Python, Game Dev), location (**Ankara**), and quick entry points into the other pages.
+
+### B. Hakkımda (About & CV)
+- Personal background: 2nd-year Software Engineering (English) student at **Ostim Technical University**, graduate of **Nevşehir Kardelen Fen Lisesi**.
+- Leadership & experience: Vice President and founding-era member of **Huawei Student Developers (HSD)** at Ostim Technical University (helping organize events like **Inspire Day** hackathon); former team captain of a **Teknofest** rocket team in high school.
+- Structured skills & CV timeline with print/PDF support.
+
+### C. Projeler (Projects & Growing Lab)
+- Frame honestly as an active, growing build space rather than pretending to have a massive finished archive:
+  - Co-op game development project built with a teammate (in progress).
+  - Personal portfolio & interactive CV web app.
+  - C#, Python, and coursework/code experiments (`https://github.com/Charonew`).
+- Keep project data in structured data modules so adding new items later is straightforward.
+
+### D. İletişim (Contact)
+- Direct email copy (`ebubekir.kakilli50@gmail.com`), GitHub (`https://github.com/Charonew`), LinkedIn slot, and a clean message form with clear submission feedback.
+
+## 5. Prompt Change Log File (`prompt-changelog.txt`)
+- After **every single prompt** I give you, create (if it does not exist yet) and update a plain text file named `prompt-changelog.txt` in the project root.
+- Ensure `prompt-changelog.txt` is listed in `.gitignore` (and never committed/pushed to Git) as it is a local working log rather than part of the published repository.
+- Each time I send a prompt, record:
+  - Date & prompt summary
+  - Files created, modified, or deleted
+  - Key changes made in that turn
+- Preserve previous entries in `prompt-changelog.txt` without deleting history.

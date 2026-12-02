@@ -1,0 +1,138 @@
+/* ==========================================================================
+   Interactive Layer — Tone Utilities, Spotlight, Tilt, Cursor Follower
+   ========================================================================== */
+
+/* Tone utilities: drive any component's accent through custom properties */
+.tone-sage {
+  --tone: var(--sage);
+  --tone-strong: var(--sage-strong);
+  --tone-ink: var(--sage-ink);
+  --tone-tint: var(--sage-tint);
+  --tone-border: var(--sage-border);
+  --spot: rgba(84, 120, 107, 0.34);
+}
+
+.tone-mauve {
+  --tone: var(--mauve);
+  --tone-strong: var(--mauve-strong);
+  --tone-ink: var(--mauve-ink);
+  --tone-tint: var(--mauve-tint);
+  --tone-border: var(--mauve-border);
+  --spot: rgba(124, 90, 102, 0.34);
+}
+
+.tone-cocoa {
+  --tone: var(--cocoa);
+  --tone-strong: var(--cocoa-strong);
+  --tone-ink: var(--cocoa-ink);
+  --tone-tint: var(--cocoa-tint);
+  --tone-border: var(--cocoa-border);
+  --spot: rgba(185, 143, 136, 0.36);
+}
+
+.tone-espresso {
+  --tone: var(--espresso);
+  --tone-strong: var(--espresso-strong);
+  --tone-ink: var(--espresso-ink);
+  --tone-tint: var(--espresso-tint);
+  --tone-border: var(--espresso-border);
+  --spot: rgba(122, 98, 88, 0.36);
+}
+
+.tone-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  background-color: var(--tone-tint);
+  color: var(--tone-ink);
+  border: 1px solid var(--tone-border);
+}
+
+/* Cursor-following spotlight glow inside cards */
+.spotlight {
+  position: relative;
+  isolation: isolate;
+}
+
+.spotlight::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: radial-gradient(
+    145px circle at var(--mx, 50%) var(--my, 50%),
+    var(--spot, rgba(84, 120, 107, 0.34)) 0%,
+    transparent 74%
+  );
+  opacity: 0;
+  transition: opacity 220ms var(--ease-out);
+  pointer-events: none;
+}
+
+.spotlight:hover::before {
+  opacity: 1;
+}
+
+/* Subtle 3D tilt toward the cursor */
+.tilt,
+.tilt:hover {
+  transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg))
+    translate3d(0, var(--lift, 0px), 0);
+  backface-visibility: hidden;
+  transition:
+    transform 260ms var(--ease-out),
+    box-shadow var(--duration-base) var(--ease-out),
+    border-color var(--duration-base) var(--ease-out);
+}
+
+.tilt:hover {
+  --lift: -3px;
+}
+
+.tilt.is-tilting {
+  transition:
+    transform 90ms linear,
+    box-shadow var(--duration-base) var(--ease-out),
+    border-color var(--duration-base) var(--ease-out);
+}
+
+/* Magnetic buttons get inline transforms from JS */
+.magnetic {
+  transition:
+    transform 200ms var(--ease-out),
+    background-color var(--duration-fast) var(--ease-out),
+    border-color var(--duration-fast) var(--ease-out),
+    color var(--duration-fast) var(--ease-out);
+}
+
+/* Subtle palette-colored cursor trail canvas (mouse / trackpad only) */
+.cursor-trail {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+@media (pointer: coarse) {
+  .cursor-trail {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor-trail {
+    display: none;
+  }
+
+  .tilt,
+  .tilt:hover {
+    transform: none;
+  }
+}
